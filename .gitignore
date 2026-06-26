@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.local
+
+# Node
+node_modules/
+
+# Generated music, downloads, task/history JSON (large — 2+ GB)
+suno_music/
+
+# Stray/scratch folder
+\!/
+
+# Personal / generated prompt batches (keep main.csv as the example)
+main2.csv
+main_tribal.csv
+music_*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

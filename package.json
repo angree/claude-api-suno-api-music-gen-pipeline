@@ -1,0 +1,30 @@
+{
+  "name": "claude-suno-music-pipeline",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A general Claude API -> Suno API pipeline: generate music prompts with Claude, batch-generate tracks via the Suno API, then poll and download the results.",
+  "scripts": {
+    "prompts": "node 01_music_prompt_generator.js",
+    "generate": "node 02_suno_music_generator.js",
+    "download": "node 03_check_and_download.js"
+  },
+  "keywords": [
+    "anthropic",
+    "claude",
+    "suno",
+    "suno-api",
+    "music-generation",
+    "ai",
+    "pipeline",
+    "prompt-generator"
+  ],
+  "author": "Grzegorz Korycki",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.65.0",
+    "axios": "^1.12.2",
+    "chalk": "^5.6.2",
+    "csv-parser": "^3.2.0",
+    "readline-sync": "^1.4.10"
+  }
+}
